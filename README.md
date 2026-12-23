@@ -1,6 +1,12 @@
 # Debug Microservices with OpenTelemetry and Prometheus
 
-Source code for the free course **[Debug Microservices with OpenTelemetry and Prometheus](https://systemdrd.com/courses/debug-microservices-with-opentelemetry-and-prometheus/)** on systemdrd.com — step 3 of the free ShopStream path.
+**Production is slow and nobody knows why. Learn to find out, on a system you break yourself.**
+
+[![course: free](https://img.shields.io/badge/course-free-16703E?style=flat-square)](https://systemdrd.com/courses/debug-microservices-with-opentelemetry/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging) [![systemdrd.com: ShopStream path](https://img.shields.io/badge/systemdrd.com-ShopStream_path-18181B?style=flat-square)](https://systemdrd.com/courses/debug-microservices-with-opentelemetry/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging)
+
+### [Start the free course →](https://systemdrd.com/courses/debug-microservices-with-opentelemetry/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging)
+
+Source code for the free course **[Debug Microservices with OpenTelemetry and Prometheus](https://systemdrd.com/courses/debug-microservices-with-opentelemetry/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging)** on systemdrd.com — step 3 of the free ShopStream path.
 
 ShopStream's checkout calls inventory and payments. Over six lessons you give all three services traces, metrics and logs, find a slow service from traces alone, build RED dashboards and an alert worth waking up for, catch a connection-pool leak and a memory leak, stop a cascading failure with timeouts, jittered retries and a circuit breaker, and generate a postmortem from telemetry.
 
@@ -57,6 +63,14 @@ docker compose -p shopstream-otel down
 | `prometheus/`, `grafana/` | scrape config, alert rules, provisioned RED dashboard |
 | `tools/` | analysis (`analyze.py`), load (`load.py`, `traffic.py`, `mix.py`), `incident.py` postmortem generator |
 | `tests/` | 11 unit tests |
+
+## Take the free course
+
+The lessons explain the why behind every script here, with diagrams, a guide and a challenge. Day 1 is open to everyone; a free account opens the rest.
+
+### [Start on systemdrd.com →](https://systemdrd.com/courses/debug-microservices-with-opentelemetry/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging)
+
+[All courses](https://systemdrd.com/courses/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging) · [Free lessons in every course](https://systemdrd.com/trial-lessons/?utm_source=github&utm_medium=readme&utm_campaign=shopstream-opentelemetry-debugging)
 
 ## License
 
